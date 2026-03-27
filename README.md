@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi everyone I am Rudra S. Solav
+I'm a first year student at VIT Bhopal University.
+I am pursuing BTech CSE[AI&ML] branch and currently in 1st year of my course.
+
+I hope to learn more about programming ,technology ,engioneering and building useful projects.
 
 <!--
 **rudrasolav/rudrasolav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
